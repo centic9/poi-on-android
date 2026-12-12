@@ -45,7 +45,7 @@ android {
         minSdkVersion 34
         targetSdkVersion 34
         versionCode 2
-        versionName '6.0.0'
+        versionName '6.0.1'
 
         // Enabling multidex support.
         multiDexEnabled = true
